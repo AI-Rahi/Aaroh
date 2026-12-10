@@ -1,0 +1,6 @@
+{
+  "name": "Reth — Jaisalmer Heritage Edition · Aaroh Escapes",
+  "description": "A 3-day Thar desert heritage journey from Jaisalmer to Sam Dunes, Kanoi, and Sonar Qila by Aaroh Escapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,1345 @@
+<!DOCTYPE html><html lang="en" class="scroll-smooth"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reth — Jaisalmer Heritage Edition · Aaroh Escapes</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      darkMode: 'class',
+      theme: {
+        extend: {
+          colors: {
+            'light-primary': '#753E0B',
+            'light-on-primary': '#FFF8F0',
+            'light-primary-container': '#945418',
+            'light-on-primary-container': '#FFFDF9',
+            'light-secondary': '#664021',
+            'light-on-secondary': '#FFF8F0',
+            'light-secondary-container': '#F5D6B3',
+            'light-on-secondary-container': '#543519',
+            'light-tertiary': '#134D64',
+            'light-on-tertiary': '#FFFFFF',
+            'light-tertiary-container': '#2B6982',
+            'light-on-tertiary-container': '#FFFFFF',
+            'light-background': '#F5E9D6',
+            'light-on-background': '#26180E',
+            'light-surface': '#F5E9D6',
+            'light-surface-dim': '#DFCBB0',
+            'light-surface-bright': '#FBF3E6',
+            'light-surface-container-lowest': '#FBF3E6',
+            'light-surface-container-low': '#EFE0C9',
+            'light-surface-container': '#E7D2B3',
+            'light-surface-container-high': '#DFC7A4',
+            'light-surface-container-highest': '#D6BC96',
+            'light-on-surface': '#26180E',
+            'light-surface-variant': '#EAD8BE',
+            'light-on-surface-variant': '#543B27',
+            'light-outline': '#8A6D51',
+            'light-outline-variant': '#CEB391',
+            'dark-primary': '#F2B863',
+            'dark-on-primary': '#2E1A06',
+            'dark-primary-container': '#A86220',
+            'dark-on-primary-container': '#FFF8F0',
+            'dark-secondary': '#DFBE98',
+            'dark-on-secondary': '#38220D',
+            'dark-secondary-container': '#4D331B',
+            'dark-on-secondary-container': '#E8CFAF',
+            'dark-tertiary': '#8BCBE8',
+            'dark-on-tertiary': '#052E3F',
+            'dark-background': '#1D130C',
+            'dark-on-background': '#F5E6D3',
+            'dark-surface': '#1D130C',
+            'dark-surface-dim': '#140D08',
+            'dark-surface-bright': '#3D2B1D',
+            'dark-surface-container-lowest': '#140D08',
+            'dark-surface-container-low': '#23170E',
+            'dark-surface-container': '#291C12',
+            'dark-surface-container-high': '#352519',
+            'dark-surface-container-highest': '#422F20',
+            'dark-on-surface': '#F5E6D3',
+            'dark-surface-variant': '#4D3725',
+            'dark-on-surface-variant': '#D9C2A7',
+            'dark-outline': '#9C7E62',
+            'dark-outline-variant': '#59402B',
+          },
+          borderRadius: {
+            'sm': '2px',
+            'DEFAULT': '4px',
+            'md': '8px',
+            'lg': '12px',
+            'xl': '16px',
+            'full': '9999px',
+          },
+          spacing: {
+            'gutter-xs': '4px',
+            'gutter-sm': '8px',
+            'gutter-md': '16px',
+            'gutter-lg': '24px',
+            'gutter-xl': '32px',
+            'section': '64px',
+            'page-margin': '32px',
+          },
+          fontFamily: {
+            'display': ['"Cormorant Garamond"', 'serif'],
+            'headline': ['"Cormorant Garamond"', 'serif'],
+            'title': ['"Cormorant Garamond"', 'serif'],
+            'body': ['"Lato"', 'sans-serif'],
+            'label': ['"Lato"', 'sans-serif'],
+            'mono': ['"Red Hat Mono"', 'monospace'],
+          },
+          fontSize: {
+            'display-lg': ['64px', { lineHeight: '72px', letterSpacing: '-0.5px', fontWeight: '500' }],
+            'display-lg-mobile': ['32px', { lineHeight: '38px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-md': ['48px', { lineHeight: '56px', letterSpacing: '-0.25px', fontWeight: '500' }],
+            'display-md-mobile': ['28px', { lineHeight: '34px', letterSpacing: '0px', fontWeight: '500' }],
+            'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.2px', fontWeight: '600' }],
+            'headline-lg-mobile': ['26px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '600' }],
+            'headline-md': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '600' }],
+            'title-lg': ['22px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '600' }],
+            'body-lg': ['18px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+            'body-md': ['16px', { lineHeight: '26px', letterSpacing: '0.1px', fontWeight: '400' }],
+            'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.8px', fontWeight: '600' }],
+            'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '1.4px', fontWeight: '600' }],
+            'mono-md': ['14px', { lineHeight: '20px', letterSpacing: '0.4px', fontWeight: '500' }],
+            'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+          },
+          transitionDuration: {
+            'state-change': '200ms',
+            'surface-enter': '500ms',
+            'dune-drift': '900ms',
+          },
+        },
+      },
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&amp;family=Lato:wght@300;400;600&amp;family=Red+Hat+Mono:wght@400;500&amp;family=Tiro+Devanagari+Hindi:ital@0;1&amp;display=swap" rel="stylesheet">
+  <style>
+    .font-devanagari {
+      font-family: 'Tiro Devanagari Hindi', 'Cormorant Garamond', serif;
+    }
+    .palace-dome {
+      clip-path: url(#palace-dome-clip);
+    }
+    .scroll-reveal-badge {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 700ms ease-out, transform 700ms ease-out;
+    }
+    .scroll-reveal-badge.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .reveal-slow {
+      opacity: 1;
+      transform: translateY(0);
+      transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1), transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .reveal-slow.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    @keyframes slowDuneFloat {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+    @keyframes routeDashFlow {
+      to { stroke-dashoffset: -48; }
+    }
+    @keyframes waypointPulse {
+      0%, 100% { transform: scale(1); opacity: 0.85; }
+      50% { transform: scale(1.45); opacity: 0.3; }
+    }
+    .animate-slow-float {
+      animation: slowDuneFloat 7s ease-in-out infinite;
+    }
+    .animate-route-dash {
+      stroke-dasharray: 6 6;
+      animation: routeDashFlow 3.5s linear infinite;
+    }
+    .animate-waypoint-pulse {
+      transform-box: fill-box;
+      transform-origin: center;
+      animation: waypointPulse 2.8s ease-in-out infinite;
+    }
+    .route-scroll-merge {
+      mix-blend-mode: multiply;
+      -webkit-mask-image: radial-gradient(ellipse 90% 90% at 50% 50%, #000 72%, transparent 100%);
+      mask-image: radial-gradient(ellipse 90% 90% at 50% 50%, #000 72%, transparent 100%);
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .reveal-slow, .scroll-reveal-badge {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+      .animate-slow-float, .animate-route-dash, .animate-waypoint-pulse {
+        animation: none !important;
+      }
+    }
+    [hidden] {
+      display: none !important;
+    }
+  </style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased selection:bg-light-primary selection:text-light-on-primary">
+
+  <!-- Rajasthani Palace / Mehrab Dome Clip-Path -->
+  <svg width="0" height="0" class="absolute pointer-events-none" aria-hidden="true">
+    <defs>
+      <clipPath id="palace-dome-clip" clipPathUnits="objectBoundingBox">
+        <path d="M 0,1 L 0,0.42 C 0,0.28 0.10,0.22 0.18,0.19 C 0.25,0.16 0.32,0.11 0.39,0.06 C 0.44,0.025 0.48,0.005 0.50,0 C 0.52,0.005 0.56,0.025 0.61,0.06 C 0.68,0.11 0.75,0.16 0.82,0.19 C 0.90,0.22 1,0.28 1,0.42 L 1,1 Z"></path>
+      </clipPath>
+    </defs>
+  </svg>
+
+  <div class="min-h-screen flex flex-col">
+
+    <!-- Top Navigation over Heritage Hero -->
+    <header class="relative z-20 w-full">
+      <nav aria-label="Primary" class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin py-gutter-lg flex items-center justify-between">
+        <a href="#top" class="flex items-center gap-gutter-sm text-dark-on-surface group">
+          <svg width="34" height="34" viewBox="0 0 100 96" fill="currentColor" aria-hidden="true" class="text-dark-on-surface transition-transform duration-state-change group-hover:scale-105">
+            <path d="M50 6 C46 19 39 29 31 38 C40 33 46 27 50 20 C54 27 60 33 69 38 C61 29 54 19 50 6 Z"></path>
+            <path d="M50 28 C44 41 34 52 22 62 C34 56 44 49 50 41 C56 49 66 56 78 62 C66 52 56 41 50 28 Z"></path>
+            <path d="M50 50 C42 64 29 76 13 86 C29 79 42 71 50 63 C58 71 71 79 87 86 C71 76 58 64 50 50 Z"></path>
+          </svg>
+          <div class="flex flex-col items-center leading-none">
+            <span class="font-display text-title-lg tracking-wider text-dark-on-surface" data-design-text-token="title-lg">Aaroh</span>
+            <span class="flex items-center gap-1.5 mt-0.5">
+              <span class="w-2.5 h-px bg-dark-primary"></span>
+              <span class="font-label text-[10px] leading-none uppercase tracking-widest text-dark-primary">Escapes</span>
+              <span class="w-2.5 h-px bg-dark-primary"></span>
+            </span>
+          </div>
+        </a>
+
+        <div class="hidden md:flex items-center gap-gutter-xl text-dark-on-surface">
+          <a href="#essence" class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-sm">The Essence</a>
+          <a href="#experiences" class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-sm">Experiences</a>
+          <a href="#days" class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-sm">The Story</a>
+          <a href="#timeline" class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface hover:text-dark-primary transition-colors duration-state-change" data-design-text-token="label-sm">Timeline</a>
+        </div>
+      </nav>
+    </header>
+
+    <!-- Heritage Centered Hero (HD Sandstone Chhatri & Sunset Caravan) -->
+    <section id="top" data-scroll-label="Jaisalmer · Chhatri Ridge" data-scroll-sub="Aaroh Original · 3 Days" class="relative -mt-24 min-h-screen flex items-center justify-center overflow-hidden bg-dark-surface text-dark-on-surface">
+      <img src="https://lh3.googleusercontent.com/aida/ALJJyrBmHoVOi6Ot8PrM5IG7pBt77zm492E7H4DPf7zrghMHP2LdzXdt_1Cu5WraqEQVJvYuaPXC6k-u2o5FTPKANS1xAuK6G_Qyy6UxwYtAxnDs-Iw9uuO4frfOtkh0UqeXowlCJ3ofG8hYLr6LP2B9ys36F5ySqmeQUCHLTiodeDY9GiAxyxN8OCKzliee1W0N0yCGw0So1TAtkSIdHbNUhXTpo4R68jGL9v0GvRBJHLQOX4u09fxp-XJXug8T_89E" alt="Carved Jaisalmer sandstone chhatri pavilion overlooking golden Thar sand dunes and a sunset camel caravan" class="absolute inset-0 w-full h-full object-cover object-center" data-stitch-original-src="8aec3bffb937254c===../../images/hero_heritage_chhatri.jpg">
+      <div class="absolute inset-0 bg-gradient-to-b from-dark-surface/75 via-dark-surface/55 to-dark-surface/85"></div>
+
+      <div class="relative z-10 w-full max-w-4xl mx-auto px-gutter-lg md:px-page-margin py-section text-center flex flex-col items-center gap-gutter-lg">
+        <div class="flex items-center gap-gutter-md">
+          <span class="hidden sm:inline-block w-10 h-px bg-dark-primary/70"></span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-dark-on-surface" data-design-text-token="label-sm">
+            Aaroh Original · Jaisalmer
+          </span>
+          <span class="hidden sm:inline-block w-10 h-px bg-dark-primary/70"></span>
+        </div>
+
+        <h1 class="font-display text-display-lg-mobile md:text-display-lg text-dark-on-surface tracking-tight" data-design-text-token="display-lg">
+          Reth
+        </h1>
+
+        <div class="flex items-center gap-gutter-md w-full max-w-xs justify-center">
+          <span class="flex-1 h-px bg-dark-on-surface/50"></span>
+          <span class="font-devanagari text-headline-md text-dark-on-surface" data-design-text-token="headline-md">रेत</span>
+          <span class="flex-1 h-px bg-dark-on-surface/50"></span>
+        </div>
+
+        <p class="font-display italic text-headline-md text-dark-on-surface max-w-xl text-balance" data-design-text-token="headline-md">
+          The desert has a way of bringing you back to yourself.
+        </p>
+
+        <p class="font-mono text-mono-sm text-dark-on-surface tracking-wide" data-design-text-token="mono-sm">
+          3 Days · 2 Desert Camp Nights · Jaisalmer to Jaisalmer · January 2027
+        </p>
+
+        <div class="pt-gutter-sm flex flex-wrap items-center justify-center gap-gutter-md">
+          <a href="#days" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md rounded-full border border-dark-on-surface/70 bg-dark-surface/45 text-dark-on-surface font-label text-label-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-dark-primary hover:text-dark-on-primary hover:border-dark-primary">
+            <span data-design-text-token="label-sm">Discover the Journey ↓</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Sculptural Desert Dune Wave into Parchment -->
+      <div aria-hidden="true" class="absolute bottom-0 inset-x-0 w-full overflow-hidden leading-none pointer-events-none">
+        <svg viewBox="0 0 1440 80" preserveAspectRatio="none" class="w-full h-12 md:h-16 fill-light-surface">
+          <path d="M0,48 C280,10 540,76 860,36 C1120,4 1300,48 1440,28 L1440,80 L0,80 Z"></path>
+        </svg>
+      </div>
+    </section>
+
+    <!-- The Essence (Creative Asymmetric Palace-Dome Portrait & Heritage Rhythm) -->
+    <section id="essence" data-scroll-label="The Essence · Sam Dunes" data-scroll-sub="Stillness in the Thar" class="bg-light-surface text-light-on-surface py-section px-gutter-lg md:px-page-margin">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex items-center gap-gutter-md">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">The Essence</span>
+            <span class="w-12 h-px bg-light-outline-variant"></span>
+          </div>
+
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface leading-tight text-balance" data-design-text-token="display-md">
+            Not just a desert escape.
+          </h2>
+
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Reth is a journey into the soul of the Thar — where golden dunes, living traditions, and ancient wisdom come together. You meet us in Jaisalmer at eleven, unpack once at our quiet Sam dunes camp for two nights, and return through Kanoi village and living Sonar Qila.
+          </p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-3 gap-gutter-md pt-gutter-sm border-t border-light-outline-variant">
+            <div class="pt-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">01 · Dusk</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reth Snan</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Sun-warmed sand &amp; brass bowls.</p>
+            </div>
+            <div class="pt-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">02 · Night</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Milky Way</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Bhavai firelight &amp; ridge telescopes.</p>
+            </div>
+            <div class="pt-gutter-md flex flex-col gap-gutter-xs">
+              <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">03 · Fort</span>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sonar Qila</h3>
+              <p class="font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Kanoi courtyards &amp; living sandstone.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col items-center gap-gutter-md reveal-slow">
+          <div class="relative w-full max-w-lg animate-slow-float">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDqcpCNEX-fspipFh4whsw2OT4cDLRg4xTXUtiTcF3gxHMvXTKDW0itTSxPilrA8c2rfBQqKrauED3mJSEv2xxlZedLvZ6-5eaUel_GspAGKLdrduCbuDAEG_f0-OQge31y2KkJCOzkmwGOznF-xfiyySo3dDfC1yM7w7Oeh2nDtgjDfaotCMvNxH_A2mE1cup5hKTeszVKNrziwlnrrALhJTKnUJV3QNh4-b6h_GyWx8_lNZhXLxGqfS_0FX-eLw" alt="3D carved wooden Rajasthani route scroll tracing Jaisalmer, Sam Dunes, Desert Camp, Kanoi, Sonar Qila, and Patwon ki Haveli" class="w-full h-auto object-contain" data-stitch-original-src="90e0964de4817740===../../images/reth_route_transparent.png">
+            <!-- Subtle Animated Caravan Route Trail Overlay -->
+            <svg viewBox="0 0 300 400" fill="none" aria-hidden="true" class="absolute inset-0 w-full h-full pointer-events-none">
+              <path d="M108 134 C145 118, 178 124, 198 130 C215 142, 224 162, 206 184 C180 205, 118 228, 114 268 C112 288, 172 290, 212 272" stroke="#945418" stroke-width="1.6" stroke-linecap="round" class="animate-route-dash opacity-70"></path>
+              <circle cx="108" cy="134" r="5" fill="#753E0B" class="animate-waypoint-pulse"></circle>
+              <circle cx="198" cy="130" r="5" fill="#753E0B" class="animate-waypoint-pulse" style="animation-delay: 0.6s"></circle>
+              <circle cx="114" cy="268" r="5" fill="#134D64" class="animate-waypoint-pulse" style="animation-delay: 1.2s"></circle>
+              <circle cx="212" cy="272" r="5" fill="#753E0B" class="animate-waypoint-pulse" style="animation-delay: 1.8s"></circle>
+            </svg>
+          </div>
+
+          <div class="w-full max-w-lg pt-gutter-sm flex flex-wrap items-center justify-between gap-gutter-xs border-t border-light-outline-variant">
+            <div class="flex flex-wrap items-center gap-1.5" role="group" aria-label="Journey route stops">
+              <button type="button" data-route-stop="Jaisalmer · 11:00 Pickup" class="route-stop-btn px-2 py-0.5 rounded-full font-mono text-mono-sm text-light-primary bg-light-surface-container-low border border-light-outline-variant transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">Jaisalmer</button>
+              <span class="text-light-on-surface-variant text-xs">→</span>
+              <button type="button" data-route-stop="Sam Dunes · Two Nights" class="route-stop-btn px-2 py-0.5 rounded-full font-mono text-mono-sm text-light-on-surface-variant border border-transparent transition-colors duration-state-change hover:border-light-outline-variant hover:text-light-primary">Sam Dunes</button>
+              <span class="text-light-on-surface-variant text-xs">→</span>
+              <button type="button" data-route-stop="Kanoi · Village Walk" class="route-stop-btn px-2 py-0.5 rounded-full font-mono text-mono-sm text-light-on-surface-variant border border-transparent transition-colors duration-state-change hover:border-light-outline-variant hover:text-light-primary">Kanoi</button>
+              <span class="text-light-on-surface-variant text-xs">→</span>
+              <button type="button" data-route-stop="Sonar Qila · 18:30 Drop" class="route-stop-btn px-2 py-0.5 rounded-full font-mono text-mono-sm text-light-on-surface-variant border border-transparent transition-colors duration-state-change hover:border-light-outline-variant hover:text-light-primary">Sonar Qila</button>
+            </div>
+            <span id="route-stop-caption" class="font-display italic text-title-lg text-light-on-surface" data-design-text-token="title-lg">Jaisalmer · 11:00 Pickup</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Desert Dune Wave + Scroll-Reveal Place Marker -->
+    <div class="bg-light-surface relative leading-none">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex justify-end pb-gutter-xs">
+        <span class="scroll-reveal-badge font-mono text-mono-sm uppercase tracking-widest text-light-primary" data-design-text-token="mono-sm">
+          ✦ Sam Dunes · Bhavai Firelight · Dark Sky
+        </span>
+      </div>
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none" class="w-full h-10 md:h-14 fill-light-surface-container-low" aria-hidden="true">
+        <path d="M0,36 C320,68 620,6 960,42 C1180,64 1340,22 1440,34 L1440,64 L0,64 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Signature Experiences (Pure Palace-Dome Framed Heritage Cards) -->
+    <section id="experiences" data-scroll-label="Signature Experiences" data-scroll-sub="Reth Snan · Bhavai · Dunes" class="bg-light-surface-container-low text-light-on-surface py-section px-gutter-lg md:px-page-margin">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="flex items-center justify-center gap-gutter-md">
+          <span class="w-12 h-px bg-light-outline-variant"></span>
+          <span class="font-label text-label-sm uppercase tracking-widest text-light-primary" data-design-text-token="label-sm">Signature Experiences</span>
+          <span class="w-12 h-px bg-light-outline-variant"></span>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-xl">
+          <article class="group flex flex-col items-center text-center gap-gutter-md reveal-slow">
+            <div class="w-full h-56 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrBa-XNSpfr3FvQCuLM7EPPWMFjroPqXQ9XsgI6dTSW_P4c240CPJNyudUqOxOFwFREIdBIjRXEA6PtJIezo0rmHXdEPI3H5UDn4h9-gGxzgOA1Bqe0kHx1VQvoBgAbrMcXfdsxAF9seYshjNCCgsJq-4CNXd3_KEel0hz9BFBtIetsDjrnqEMs2IGy8ldoljRRY-Fuz9CLCFAA47sL0Bfjxo4REUnYr9xkCUp6Gp20YysnnqnEu" alt="Traveller resting in warm Thar desert sand for the traditional Reth Snan sand bath" class="w-full h-full object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="1e4b305e6da76eaf===../../images/reth_snan_pdf.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reth Snan</h3>
+              <p class="font-body text-body-md italic text-light-on-surface-variant" data-design-text-token="body-md">A sand bath like no other</p>
+            </div>
+          </article>
+
+          <article class="group flex flex-col items-center text-center gap-gutter-md reveal-slow" style="transition-delay: 120ms">
+            <div class="w-full h-56 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsZ4L1FWHhgB6vd9_MTygYI8wak0Ds3gK0dezBiAImJ8Xlb0UYMKuTgFlNOl-Yp4huffz1B3CmBTvIAEyVFBnGAC11mQrxq8xLst_1CmgY-pf7YvABLyhy3vV2559-2ScJrNl8bYLDRCV-mEmotE74zYrcZiH3o9LbZM5e87OjG-Z6vmfMpJt99dQX1bvslhGunStTWwFKFL_DV9nWch9uXP6seozDyLQBk63i_zunQJPbuMKPF2YpRWoAHpaFixF73KPD" alt="Traditional Rajasthani kamaicha and brass singing bowls" class="w-full h-full object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="8b8a83b0a4580bf9===../../images/manganiyar_folk_instruments.jpg">
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sound Bathing</h3>
+              <p class="font-body text-body-md italic text-light-on-surface-variant" data-design-text-token="body-md">Find your inner rhythm</p>
+              <button type="button" data-play-sound="bowl" class="mt-1 inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface text-light-primary font-mono text-mono-sm transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span>♪</span><span>Hear Singing Bowl</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="group flex flex-col items-center text-center gap-gutter-md reveal-slow" style="transition-delay: 240ms">
+            <div class="w-full h-56 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxEwh9yNTvHEYAmOJlWZ9Cxhwc0-lNSepnX3m1oNv2YlpcWWU-Xrpb-nDKgfBLWXRjffoek44jhpz5DPHaZHKbRAOAkNOA79IJAAiXfOGpA5IAK1foWpc_ri9PsNO36ZXdHw32QUd6i7Oh3LOkou67Dr1E-MjYf6nYjVXFyTCeUyRb4kNr1wT7ZwTXjPKhTaGN796WzFcGKPtZPvI4Mr66yhyPA2F5wd9orkjAWnRpopotvPR4pX4G2woHLw" alt="Rajasthani Bhavai folk dancer balancing brass pots by firelight in Jaisalmer" class="w-full h-full object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="2105279f72a8fbdf===../../images/jaisalmer_folk_dance.jpg">
+            </div>
+            <div class="flex flex-col items-center gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Bhavai &amp; Folk Dance</h3>
+              <p class="font-body text-body-md italic text-light-on-surface-variant" data-design-text-token="body-md">A dance of devotion</p>
+              <button type="button" data-play-sound="kamaicha" class="mt-1 inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface text-light-primary font-mono text-mono-sm transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                <span>♪</span><span>Hear Folk Rhythm</span>
+              </button>
+            </div>
+          </article>
+
+          <article class="group flex flex-col items-center text-center gap-gutter-md reveal-slow" style="transition-delay: 360ms">
+            <div class="w-full h-56 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAD8JYw0nDquHTbaCkcHNpNHycQYdC-OgGlxaBG81NAhvVZLRDZfX0q3X3Vzq3IgHTSobfrGctZoFfSr4qxG2GrmLTAx8R01tAhTK2Aoty9A6W_8ANJpdt79hNmrSajc4qQGHKq1iBkgqTdXiMZCWuMSpG9-Fu-BArf8eAeVS9I9_DchS4gGrdt3N-ixgldckaj674YPT9kWllO0_TpBtKoRVVfz9W5bzJ9YL1nbyHQJUslIdSoJkC1" alt="Lantern-lit dinner table on the Thar dunes under the Milky Way" class="w-full h-full object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="f6bc9e83f2f0fb8a===../../images/dinner_on_dunes.jpg">
+            </div>
+            <div class="flex flex-col gap-gutter-xs">
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dinner on the Dunes</h3>
+              <p class="font-body text-body-md italic text-light-on-surface-variant" data-design-text-token="body-md">Under a thousand stars</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desert Dune Wave into Storytelling Journey -->
+    <div class="bg-light-surface-container-low relative leading-none">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex justify-start pb-gutter-xs">
+        <span class="scroll-reveal-badge font-mono text-mono-sm uppercase tracking-widest text-light-primary" data-design-text-token="mono-sm">
+          ✦ Jaisalmer → Sam Dunes → Kanoi → Sonar Qila
+        </span>
+      </div>
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none" class="w-full h-10 md:h-14 fill-light-surface-container" aria-hidden="true">
+        <path d="M0,28 C260,64 580,8 920,44 C1160,66 1320,18 1440,38 L1440,64 L0,64 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Day-by-Day Storytelling Itinerary (Pickup to Drop, Warm Sandstone Band) -->
+    <section id="days" data-scroll-label="Pickup to Drop · 3 Days" data-scroll-sub="11:00 Pickup to 18:30 Drop" class="bg-light-surface-container text-light-on-surface py-section px-gutter-lg md:px-page-margin">
+      <div class="max-w-6xl mx-auto flex flex-col gap-section">
+
+        <!-- Story Arc Header -->
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-sm pb-gutter-xl border-b border-light-outline-variant">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-px bg-light-outline"></span>
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">
+              The Journey · Pickup to Drop
+            </span>
+            <span class="w-10 h-px bg-light-outline"></span>
+          </div>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+            Three days. A different world.
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            Every hour on Reth flows as one unbroken story — from our 11:00 pickup in Jaisalmer, across two silent nights on the dunes, to your 18:30 drop in the old city.
+          </p>
+        </div>
+
+        <!-- Chapter 01 -->
+        <div class="flex flex-col gap-gutter-xl">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">Chapter 01 · Day One · रेगिस्तान की ओर</span>
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              You leave Jaisalmer at eleven, rest through the midday heat, and meet the desert at dusk.
+            </h3>
+          </div>
+
+          <div class="relative border-l-2 border-light-outline-variant flex flex-col gap-gutter-xl">
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-3 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">11:00 – 15:30</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pickup, Camp Arrival &amp; Midday Stillness</h4>
+              </div>
+              <div class="lg:col-span-9">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Your journey begins at <strong class="font-semibold text-light-on-surface">11:00</strong> in Jaisalmer, where we meet you and drive west as fort walls give way to open scrubland and wind-sculpted ridges. By <strong class="font-semibold text-light-on-surface">12:30</strong> you unpack once at our quiet Sam dunes camp, share a warm Rajasthani vegetarian lunch at <strong class="font-semibold text-light-on-surface">13:30</strong>, and let the afternoon slow down inside your tent while the desert heat peaks.
+                </p>
+              </div>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center reveal-slow">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-7 flex flex-col items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">16:30 · The Transition</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Reth Snan &amp; Brass Singing Bowls</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  As the sun softens, you step onto the dune ridge to sink into sun-warmed sand for <em>Reth Snan</em> — an old desert practice that draws out travel fatigue — before resting on woven mats as brass singing bowls and acoustic desert instruments quiet the mind.
+                </p>
+                <button type="button" data-play-sound="bowl" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface text-light-primary font-mono text-mono-sm transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                  <span>♪</span><span>Play Singing Bowl</span>
+                </button>
+              </div>
+              <figure class="lg:col-span-5 overflow-hidden rounded-md border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD0KXzhxVe0YiXqjkTk4DGsiWiZLrDRNftQb_tL9FhGtOwvX02pQMR5g_XXHZMWdjm1umQfKWmR_4YhcgH1IqJRijWKeyp0Z4xJcTGpquj4dPnehLcu6rFnaH2YmrjFLf-VjgczVSfr9KN-T6BppRuMqRzMHllwxhYHAQ4S29B_Tqu7TVEL41W9OXleaiRvgOeumdJerZMguNKcPc_gf4WUHL2N5-azzAS11p6NU2B2IdR6oRxjaM1SUHWk6Q" alt="Brass singing bowls on a woven mat beside sun-warmed Thar sand dunes" class="w-full h-64 object-cover transition-transform duration-dune-drift ease-out hover:scale-105" data-stitch-original-src="48ce0d0848c6da2f===../../images/reth_snan_sand_bath.jpg">
+              </figure>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center reveal-slow">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-tertiary border-2 border-light-surface-container"></span>
+              <figure class="lg:col-span-5 order-2 lg:order-1 overflow-hidden rounded-md border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrD9RZ_ya8Q4RIp88Zfk3HoWmvusaaRVLnlIxWbdag4PUr5TanZbBat1vQyppQHpJV7mkQepKPK7RWRZ7_srAv237HdQBN9r7R8t6bNW_gnj3j9PRdomYqmngWssVhT_leQCaAkB74D9bs47mjclNFXjVoNwjSpMo2uIEdtfqgs3h9colbzAkHcbq46wdNsD5Oad0G1_zH_4YCJzv2thozx0VF5ca7vwiAL2vp8CDiu9EgpEMCQjyAoVX1hqkUCe7Q" alt="Rajasthani folk musician by lantern light under the Thar Milky Way" class="w-full h-64 object-cover transition-transform duration-dune-drift ease-out hover:scale-105" data-stitch-original-src="81e5c8d3b9a5f01a===../../images/bhavai_folk_stargazing.jpg">
+              </figure>
+              <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-tertiary tabular-nums" data-design-text-token="mono-sm">18:00 – 22:30 · Firelight to Milky Way</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sunset Chai, Bhavai Dance &amp; Dark-Ridge Telescopes</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  High tea and hot masala chai arrive on the crest at <strong class="font-semibold text-light-on-surface">18:00</strong> as shadows stretch across the sand. At <strong class="font-semibold text-light-on-surface">19:00</strong>, Bhavai dancers balancing brass pots perform by firelight before an unhurried <strong class="font-semibold text-light-on-surface">20:00</strong> dinner — ending at <strong class="font-semibold text-light-on-surface">21:30</strong> on a dark ridge with telescopes pointed at the Milky Way.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 02 -->
+        <div class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-light-outline-variant">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">Chapter 02 · Day Two · टीलों पर एक दिन</span>
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              First light on camelback, Manganiyar melodies at noon, and a lantern-lit table on the sand.
+            </h3>
+          </div>
+
+          <div class="relative border-l-2 border-light-outline-variant flex flex-col gap-gutter-xl">
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center reveal-slow">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">06:30 – 09:30 · Dawn on the Crest</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sunrise Camel Safari &amp; Morning Yoga</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Before the desert warms, camels carry you across untouched wind ripples to a quiet ridge for sunrise yoga and breathwork. You ride back into camp as the sun clears the horizon for a fresh <strong class="font-semibold text-light-on-surface">08:30</strong> breakfast.
+                </p>
+              </div>
+              <figure class="lg:col-span-5 overflow-hidden rounded-md border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrCsPccWLtVhv85WXb8bI2e3EVJSu5Z2jouZ89XDY3E48kd3F6Mz_6lF2U3ZJ4efcxpnIfKoebR5a8MLlPtVtZI8Vli6e8VxtHJ4IYBSKOqKl0Q6CJ78_ybFNqGoUQ0LSnT_kHurfEC2rC7uu2BT_kgIzCO1Vn4GCBHXi3g1yNEdeLZOH7MxxejN7FhegUAP3rPiB1uOMwX_Qo4eELWP4KPW-aD0al7NTKMqAktGiSMGlHDWPPxC3g2PWcB5" alt="Camel silhouette along a sand dune crest in Jaisalmer at dawn" class="w-full h-64 object-cover transition-transform duration-dune-drift ease-out hover:scale-105" data-stitch-original-src="c2bb4e8f029edcd5===../../images/camel_sunrise_dunes.jpg">
+              </figure>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center reveal-slow">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <figure class="lg:col-span-5 order-2 lg:order-1 overflow-hidden rounded-md border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrAsZ4L1FWHhgB6vd9_MTygYI8wak0Ds3gK0dezBiAImJ8Xlb0UYMKuTgFlNOl-Yp4huffz1B3CmBTvIAEyVFBnGAC11mQrxq8xLst_1CmgY-pf7YvABLyhy3vV2559-2ScJrNl8bYLDRCV-mEmotE74zYrcZiH3o9LbZM5e87OjG-Z6vmfMpJt99dQX1bvslhGunStTWwFKFL_DV9nWch9uXP6seozDyLQBk63i_zunQJPbuMKPF2YpRWoAHpaFixF73KPD" alt="Traditional Rajasthani kamaicha and khartal instruments beside a brass lantern" class="w-full h-64 object-cover transition-transform duration-dune-drift ease-out hover:scale-105" data-stitch-original-src="8b8a83b0a4580bf9===../../images/manganiyar_folk_instruments.jpg">
+              </figure>
+              <div class="lg:col-span-7 order-1 lg:order-2 flex flex-col items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">10:00 – 15:30 · Play, Table &amp; Folk Heritage</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dune Games, Midday Rest &amp; Kamaicha Ballads</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  At <strong class="font-semibold text-light-on-surface">10:00</strong>, the cool sand turns into a playground for family dune cricket and tug of war. After a slow <strong class="font-semibold text-light-on-surface">13:00</strong> lunch and afternoon rest in your tent, unamplified Manganiyar <em>kamaicha</em> and <em>khartal</em> rhythms set the mood for late afternoon.
+                </p>
+                <button type="button" data-play-sound="kamaicha" class="inline-flex items-center gap-1.5 px-3 py-1 rounded-full border border-light-outline-variant bg-light-surface text-light-primary font-mono text-mono-sm transition-colors duration-state-change hover:bg-light-primary hover:text-light-on-primary">
+                  <span>♪</span><span>Play Kamaicha Note</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center reveal-slow">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">16:00 – 18:30 · High Ridges</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">4x4 Jeep Safari &amp; Sunset High Tea</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  An open-top 4x4 climbs the sweeping outer Thar crests at <strong class="font-semibold text-light-on-surface">16:00</strong>, reaching viewpoints far from the camp trail before returning at <strong class="font-semibold text-light-on-surface">17:30</strong> for hot chai and evening snacks as the horizon glows copper.
+                </p>
+              </div>
+              <figure class="lg:col-span-5 overflow-hidden rounded-md border border-light-outline-variant">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrA-KuhhadZTMTwHVAYoUydFqTHxWYo27BmCpDM61T65xg5cz-Cts_2qlhxBLr0Q3tc4Xk2u_ZBu2bxOeTwgx8iKQlSrCroy5SrfhkpLKHD7AR1oUwe-E4pwFTNeDuhjctuj4BRbiI2F4MOd6qLij1tY91BfoJihuKaorL_iV0nhb7br952jxgezZaSyyWh2w0KQ2_gecxcFhzQV6hHfwB9ih9gmurlBmWC9e3dz7r28feocz9lcW5664gY" alt="4x4 open-top desert safari jeep paused on a golden Thar sand dune crest" class="w-full h-64 object-cover transition-transform duration-dune-drift ease-out hover:scale-105" data-stitch-original-src="8b3a0504d332bc06===../../images/jeep_safari_dunes.jpg">
+              </figure>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-tertiary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-12 grid grid-cols-1 md:grid-cols-2 gap-gutter-lg">
+                <figure>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrAD8JYw0nDquHTbaCkcHNpNHycQYdC-OgGlxaBG81NAhvVZLRDZfX0q3X3Vzq3IgHTSobfrGctZoFfSr4qxG2GrmLTAx8R01tAhTK2Aoty9A6W_8ANJpdt79hNmrSajc4qQGHKq1iBkgqTdXiMZCWuMSpG9-Fu-BArf8eAeVS9I9_DchS4gGrdt3N-ixgldckaj674YPT9kWllO0_TpBtKoRVVfz9W5bzJ9YL1nbyHQJUslIdSoJkC1" alt="Lantern-lit Rajasthani dinner table set on the Thar sand dunes at night" class="w-full h-64 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="f6bc9e83f2f0fb8a===../../images/dinner_on_dunes.jpg">
+                </figure>
+                <figure>
+                  <img src="https://lh3.googleusercontent.com/aida/ALJJyrBq-bdNa-Mf1Lx6vaXzC3wEIxukriSxNE9p2DV4ENOMBQljfz_7NOJrJ-MDIOb7r34hBO41Gchh29ablla3Qvl39JUrxw8L_bQrk-FXKQqHMOds2pwWxdZi5jtzQJl0PTcosbvOaLgvv_WqyK4UjvpJrFpDboW0rW5IZmkguSYC72ejQv7saZAG_-gTMvZIkhkWtFVMm3AaAO4KtA19j2Sokv2c47mmRvgfZadOK0gr7s2BeMP_lMpHyFdWJzJ5xg" alt="Lantern-lit canvas desert camp tent with a brass telescope under the Thar Milky Way" class="w-full h-64 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="0dc21ab4e350009b===../../images/desert_camp_stargazing.jpg">
+                </figure>
+              </div>
+              <div class="lg:col-span-12 flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-tertiary tabular-nums" data-design-text-token="mono-sm">19:30 · Night Two on the Sand</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Lantern-Lit Dinner on the Dunes &amp; Canvas Stargazing</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty max-w-3xl" data-design-text-token="body-md">
+                  Your second evening culminates at <strong class="font-semibold text-light-on-surface">19:30</strong> around a table laid directly on the sand, ringed by brass lanterns and served with slow-cooked Marwar dishes under open sky — before retiring to your canvas tent beneath the stars.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Chapter 03 -->
+        <div class="flex flex-col gap-gutter-xl pt-gutter-xl border-t border-light-outline-variant">
+          <div class="max-w-3xl flex flex-col gap-gutter-sm">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">Chapter 03 · Day Three · स्वर्ण नगरी की ओर</span>
+            <h3 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+              From Kanoi’s mud-plastered courtyards into India’s living fort, ending with an old-city food trail.
+            </h3>
+          </div>
+
+          <div class="relative border-l-2 border-light-outline-variant flex flex-col gap-gutter-xl">
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-3 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">08:30 – 11:30</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Farewell Breakfast &amp; Kanoi Village Walk</h4>
+              </div>
+              <div class="lg:col-span-9">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  After an <strong class="font-semibold text-light-on-surface">08:30</strong> breakfast at camp, we pack up and drive into <strong class="font-semibold text-light-on-surface">Kanoi</strong> at <strong class="font-semibold text-light-on-surface">10:00</strong>. Walking through mud-plastered courtyards with local hosts, you see how desert households harvest scarce rain, weave, and cook with the rhythms of the Thar.
+                </p>
+              </div>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-center">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-primary border-2 border-light-surface-container"></span>
+              <figure class="lg:col-span-5">
+                <img src="https://lh3.googleusercontent.com/aida/ALJJyrARqtpjzhpOu370kLG2BFO5G3Z5XXuxDqIebkdgSn6AgFQBYLdgGeOE7KmJ-onKek5eIuy-kddY_HYrzHx6LBfQdnlJWYSa6SAXH47ub7ymZ4SF7zoSI7PTteQV_UcRKmOTM1CIvR8YVm1Nt3vRlBnO-wYF2W5nMQRyKccxKzUlrBmL7om1LUYChW33-qj3PZ257o_HSQ-GQTELku0xn1QpmVjS3gFjoBpa6qXFA4IAKuVANYoG2GG3zB_quOY" alt="Carved yellow sandstone facades of Jaisalmer Fort and Patwon ki Haveli" class="w-full h-72 object-cover rounded-md border border-light-outline-variant" data-stitch-original-src="4905dce12d3ebf84===../../images/jaisalmer_sonar_qila.jpg">
+              </figure>
+              <div class="lg:col-span-7 flex flex-col gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary tabular-nums" data-design-text-token="mono-sm">12:30 – 15:30 · Living Sandstone</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sonar Qila &amp; Patwon ki Haveli</h4>
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  By <strong class="font-semibold text-light-on-surface">12:30</strong> we enter <strong class="font-semibold text-light-on-surface">Sonar Qila</strong> (est. 1156 AD), where nearly 4,000 people still live inside golden limestone ramparts among carved Jain temples. At <strong class="font-semibold text-light-on-surface">14:30</strong>, step inside the five merchant mansions of <strong class="font-semibold text-light-on-surface">Patwon ki Haveli</strong> to trace their lace-like <em>jharokha</em> stonework.
+                </p>
+              </div>
+            </div>
+
+            <div class="relative pl-gutter-lg md:pl-gutter-xl grid grid-cols-1 lg:grid-cols-12 gap-gutter-lg items-start">
+              <span aria-hidden="true" class="absolute -left-2 top-2 w-4 h-4 rounded-full bg-light-tertiary border-2 border-light-surface-container"></span>
+              <div class="lg:col-span-3 flex flex-col gap-gutter-xs">
+                <span class="font-mono text-mono-sm text-light-tertiary tabular-nums" data-design-text-token="mono-sm">16:00 – 18:30</span>
+                <h4 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Old-City Food Trail &amp; City Centre Drop</h4>
+              </div>
+              <div class="lg:col-span-9">
+                <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                  Before the sun sets, we follow the aroma of Jaisalmer’s old lanes at <strong class="font-semibold text-light-on-surface">16:00</strong> — tasting crisp <em>pyaaz kachoris</em>, saffron-rich <em>makhaniya lassi</em>, and slow-roasted <em>ghotua laddoos</em> — bringing your three-day circle to a close with an <strong class="font-semibold text-light-on-surface">18:30</strong> drop in Jaisalmer city centre.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Section 1: Desert Camp Stay (Deep Roasted-Umber Asymmetric Layout) -->
+    <section id="stay" data-scroll-label="Desert Camp Stay" data-scroll-sub="Two Nights · Sam Dunes" class="bg-dark-surface text-dark-on-surface py-section px-gutter-lg md:px-page-margin border-t border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center">
+        <div class="lg:col-span-6 flex justify-center">
+          <img src="https://lh3.googleusercontent.com/aida/ALJJyrBq-bdNa-Mf1Lx6vaXzC3wEIxukriSxNE9p2DV4ENOMBQljfz_7NOJrJ-MDIOb7r34hBO41Gchh29ablla3Qvl39JUrxw8L_bQrk-FXKQqHMOds2pwWxdZi5jtzQJl0PTcosbvOaLgvv_WqyK4UjvpJrFpDboW0rW5IZmkguSYC72ejQv7saZAG_-gTMvZIkhkWtFVMm3AaAO4KtA19j2Sokv2c47mmRvgfZadOK0gr7s2BeMP_lMpHyFdWJzJ5xg" alt="Lantern-lit canvas desert camp tent under the Thar Milky Way" class="w-full max-w-lg h-80 md:h-96 object-cover palace-dome" data-stitch-original-src="0dc21ab4e350009b===../../images/desert_camp_stargazing.jpg">
+        </div>
+
+        <div class="lg:col-span-6 flex flex-col gap-gutter-lg">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-dark-primary tracking-widest" data-design-text-token="label-sm">Stay · निवास</span>
+            <h2 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface text-balance" data-design-text-token="display-md">
+              Desert Camp
+            </h2>
+            <p class="font-body text-body-lg text-dark-on-surface-variant text-pretty" data-design-text-token="body-lg">
+              A quiet home in the heart of the Thar. You unpack once for both nights beside the Sam dunes — far from highway noise and stage-lit party camps.
+            </p>
+          </div>
+
+          <div class="divide-y divide-dark-outline-variant border-y border-dark-outline-variant">
+            <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+              <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Canvas &amp; Winter Bedding</span>
+              <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">Unpack Once</span>
+            </div>
+            <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+              <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Open-Air Brass Lantern Dining</span>
+              <span class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">Marwar Table</span>
+            </div>
+            <div class="py-gutter-md flex items-baseline justify-between gap-gutter-md">
+              <span class="font-title text-title-lg text-dark-on-surface" data-design-text-token="title-lg">Private Dark-Ridge Stargazing</span>
+              <span class="font-mono text-mono-sm text-dark-tertiary" data-design-text-token="mono-sm">Milky Way</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desert Dune Wave into Culture & Heritage -->
+    <div class="bg-dark-surface relative leading-none">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex justify-end pb-gutter-xs">
+        <span class="scroll-reveal-badge font-mono text-mono-sm uppercase tracking-widest text-dark-primary" data-design-text-token="mono-sm">
+          ✦ Sonar Qila · Patwon ki Haveli · Bhavai Folk Dance
+        </span>
+      </div>
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none" class="w-full h-10 md:h-14 fill-light-surface-container-low" aria-hidden="true">
+        <path d="M0,32 C340,68 680,10 1020,44 C1220,62 1350,20 1440,34 L1440,64 L0,64 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Section 2: Culture, Heritage & Folk Dance of Jaisalmer (Warm Parchment Editorial Layout) -->
+    <section id="culture-heritage" data-scroll-label="Culture &amp; Folk Dance" data-scroll-sub="Jaisalmer · Rajasthan" class="bg-light-surface-container-low text-light-on-surface py-section px-gutter-lg md:px-page-margin">
+      <div class="max-w-6xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-sm">
+          <div class="flex items-center gap-gutter-md">
+            <span class="w-10 h-px bg-light-outline"></span>
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">
+              Culture &amp; Heritage · लोक नृत्य और स्वर्ण नगरी
+            </span>
+            <span class="w-10 h-px bg-light-outline"></span>
+          </div>
+          <h2 class="font-display text-display-md-mobile md:text-display-md text-light-on-surface text-balance" data-design-text-token="display-md">
+            Living sandstone &amp; the folk rhythms of Jaisalmer.
+          </h2>
+          <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+            From the 1156 AD ramparts of Sonar Qila and the carved <em>jharokhas</em> of Patwon ki Haveli to Bhavai dancers balancing brass pots by firelight — Rajasthan’s desert heritage is lived, not staged.
+          </p>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl pt-gutter-md">
+          <article class="flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrARqtpjzhpOu370kLG2BFO5G3Z5XXuxDqIebkdgSn6AgFQBYLdgGeOE7KmJ-onKek5eIuy-kddY_HYrzHx6LBfQdnlJWYSa6SAXH47ub7ymZ4SF7zoSI7PTteQV_UcRKmOTM1CIvR8YVm1Nt3vRlBnO-wYF2W5nMQRyKccxKzUlrBmL7om1LUYChW33-qj3PZ257o_HSQ-GQTELku0xn1QpmVjS3gFjoBpa6qXFA4IAKuVANYoG2GG3zB_quOY" alt="Golden sandstone carvings of Patwon ki Haveli and Sonar Qila in Jaisalmer" class="w-full h-72 object-cover palace-dome" data-stitch-original-src="4905dce12d3ebf84===../../images/jaisalmer_sonar_qila.jpg">
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">The Golden City &amp; Living Fort</h3>
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">1156 AD</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                Walk through Kanoi’s desert courtyards, enter Sonar Qila where 4,000 residents still live, and trace the merchant stonework of Patwon ki Haveli.
+              </p>
+            </div>
+          </article>
+
+          <article class="flex flex-col gap-gutter-md">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDxEwh9yNTvHEYAmOJlWZ9Cxhwc0-lNSepnX3m1oNv2YlpcWWU-Xrpb-nDKgfBLWXRjffoek44jhpz5DPHaZHKbRAOAkNOA79IJAAiXfOGpA5IAK1foWpc_ri9PsNO36ZXdHw32QUd6i7Oh3LOkou67Dr1E-MjYf6nYjVXFyTCeUyRb4kNr1wT7ZwTXjPKhTaGN796WzFcGKPtZPvI4Mr66yhyPA2F5wd9orkjAWnRpopotvPR4pX4G2woHLw" alt="Rajasthani Bhavai folk dancer balancing brass pots by firelight in Jaisalmer" class="w-full h-72 object-cover palace-dome" data-stitch-original-src="2105279f72a8fbdf===../../images/jaisalmer_folk_dance.jpg">
+            <div class="flex flex-col gap-gutter-xs pt-gutter-xs border-t border-light-outline-variant">
+              <div class="flex items-baseline justify-between">
+                <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Folk Dance of Rajasthan &amp; Jaisalmer</h3>
+                <span class="font-mono text-mono-sm text-light-primary" data-design-text-token="mono-sm">Bhavai · Manganiyar</span>
+              </div>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                At dusk, Bhavai dancers balance stacked brass <em>matkas</em> by firelight alongside Manganiyar musicians playing unamplified <em>kamaicha</em> and <em>khartal</em> ballads.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Day-by-Day Activity Timeline (Full-Width Interactive 3-Day Schedule) -->
+    <section id="timeline" data-scroll-label="Day-by-Day Timeline" data-scroll-sub="Hour by Hour · Jaisalmer" class="bg-light-surface text-light-on-surface py-section px-gutter-lg md:px-page-margin border-t border-light-outline-variant">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-gutter-md">
+          <div class="flex flex-col gap-gutter-xs">
+            <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">Day-by-Day Activity Timeline</span>
+            <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+              Three days, hour by hour
+            </h2>
+          </div>
+          <span class="font-mono text-mono-sm text-light-on-surface-variant" data-design-text-token="mono-sm">
+            Jaisalmer → Desert Camp → Kanoi → Jaisalmer
+          </span>
+        </div>
+
+        <!-- COMPONENT: tabs-horizontal -->
+        <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="w-full">
+          <div role="tablist" aria-label="Journey days" class="flex flex-wrap items-center gap-gutter-lg border-b border-light-outline-variant mb-gutter-xl">
+            <button role="tab" id="tab-day-1" aria-selected="true" aria-controls="panel-day-1" tabindex="0" class="day-tab pb-gutter-md border-b-2 border-light-primary text-light-primary font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Day 01 · Into the Desert</span>
+            </button>
+            <button role="tab" id="tab-day-2" aria-selected="false" aria-controls="panel-day-2" tabindex="-1" class="day-tab pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Day 02 · A Day on the Dunes</span>
+            </button>
+            <button role="tab" id="tab-day-3" aria-selected="false" aria-controls="panel-day-3" tabindex="-1" class="day-tab pb-gutter-md border-b-2 border-transparent text-light-on-surface-variant hover:text-light-on-surface font-label text-label-lg uppercase tracking-wider transition-colors duration-state-change">
+              <span data-design-text-token="label-lg">Day 03 · Back to the City</span>
+            </button>
+          </div>
+
+          <!-- Day 1 Panel -->
+          <div role="tabpanel" id="panel-day-1" aria-labelledby="tab-day-1" tabindex="0" class="day-panel flex flex-col gap-gutter-lg">
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Stay</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Desert Camp</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Meals</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Lunch · High Tea · Dinner</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Chapter</span>
+                <span class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">Toward the Desert</span>
+              </div>
+            </div>
+
+            <div class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">11:00</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Pickup from Jaisalmer</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">We meet you in Jaisalmer and drive out toward the quiet dunes.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">12:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Check in, Lunch &amp; Rest</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Settle into your tent, share a Rajasthani vegetarian lunch at 13:30, and rest through the warmest hours.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">16:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Sound Bath + Reth Snan</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Lie back in sun-warmed sand for the Reth Snan, then rest on mats while singing bowls and desert instruments play.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">18:00</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">High Tea, Bhavai &amp; Dinner</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Chai at sunset, a live Bhavai folk performance at 19:00, and dinner under the open sky at 20:00.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-tertiary" data-design-text-token="mono-md">21:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Stargazing on the Dunes</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Telescopes set up on the sand, far from city lights, to look at the stars and the Milky Way before bed.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 2 Panel -->
+          <div role="tabpanel" id="panel-day-2" aria-labelledby="tab-day-2" tabindex="0" hidden class="day-panel flex flex-col gap-gutter-lg">
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Stay</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Desert Camp (Night 2)</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Meals</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">All Meals + High Tea</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Chapter</span>
+                <span class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">टीलों पर एक दिन</span>
+              </div>
+            </div>
+
+            <div class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">06:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Camel Safari + Dune Yoga</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Ride out on camels at first light to a quiet crest for sunrise yoga, returning for breakfast at 08:30.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">10:00</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Family Games, Lunch &amp; Rest</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Dune cricket, tug of war, and traditional games on cool sand, followed by lunch at 13:00 and a slow afternoon rest.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">16:00</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">4x4 Jeep Safari &amp; High Tea</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">A 4x4 drive over the high crests of the Thar, returning for sunset chai and snacks at 17:30.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-tertiary" data-design-text-token="mono-md">19:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Dinner on the Dunes</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">A table laid out on the sand and lit with lanterns, with Rajasthani dishes served under the stars.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Day 3 Panel -->
+          <div role="tabpanel" id="panel-day-3" aria-labelledby="tab-day-3" tabindex="0" hidden class="day-panel flex flex-col gap-gutter-lg">
+            <div class="p-gutter-lg rounded-md bg-light-surface-container-lowest border border-light-outline-variant grid grid-cols-1 md:grid-cols-3 gap-gutter-md">
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Stay</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Ends in Jaisalmer</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Meals</span>
+                <span class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Breakfast · Food Trail</span>
+              </div>
+              <div>
+                <span class="font-label text-label-sm uppercase text-light-on-surface-variant block" data-design-text-token="label-sm">Chapter</span>
+                <span class="font-title text-title-lg text-light-primary" data-design-text-token="title-lg">स्वर्ण नगरी की ओर</span>
+              </div>
+            </div>
+
+            <div class="divide-y divide-light-outline-variant border-y border-light-outline-variant">
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">08:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Breakfast &amp; Kanoi Village</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">A final breakfast at camp before walking through Kanoi village at 10:00 to see how desert families live and work.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">12:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Jaisalmer Fort (Sonar Qila)</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Enter India’s largest living fort, where 4,000 people still reside among yellow sandstone homes and temples.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">14:30</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Patwon ki Haveli</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Explore five merchant havelis renowned for finely carved sandstone facades, jharokhas, and painted interiors.</p>
+              </div>
+              <div class="py-gutter-md grid grid-cols-1 md:grid-cols-12 gap-gutter-sm items-baseline">
+                <span class="md:col-span-2 font-mono text-mono-md tabular-nums text-light-primary" data-design-text-token="mono-md">16:00</span>
+                <span class="md:col-span-4 font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Old City Food Trail &amp; Drop</span>
+                <p class="md:col-span-6 font-body text-body-md text-light-on-surface-variant" data-design-text-token="body-md">Taste kachoris, makhaniya lassi, and ghotua laddoos through the old lanes before an 18:30 drop in the city centre.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Local Heritage & History Spotlight (Unboxed Animated Storytelling Chronicle with Arch Imagery) -->
+    <section id="history-spotlight" data-scroll-label="Heritage &amp; History" data-scroll-sub="1156 AD · Living Thar" class="bg-light-surface-container-low text-light-on-surface py-section px-gutter-lg md:px-page-margin border-t border-light-outline-variant">
+      <div class="max-w-6xl mx-auto flex flex-col gap-section">
+        <div class="max-w-3xl flex flex-col gap-gutter-sm">
+          <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">
+            Local Heritage &amp; History Spotlight
+          </span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface text-balance" data-design-text-token="headline-lg">
+            Nine centuries of sandstone, trade routes, and desert craft.
+          </h2>
+        </div>
+
+        <div class="flex flex-col gap-section">
+          <!-- Story 1: Sonar Qila (Image Left, Story Right) -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center reveal-slow">
+            <figure class="lg:col-span-5 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrARqtpjzhpOu370kLG2BFO5G3Z5XXuxDqIebkdgSn6AgFQBYLdgGeOE7KmJ-onKek5eIuy-kddY_HYrzHx6LBfQdnlJWYSa6SAXH47ub7ymZ4SF7zoSI7PTteQV_UcRKmOTM1CIvR8YVm1Nt3vRlBnO-wYF2W5nMQRyKccxKzUlrBmL7om1LUYChW33-qj3PZ257o_HSQ-GQTELku0xn1QpmVjS3gFjoBpa6qXFA4IAKuVANYoG2GG3zB_quOY" alt="Golden Jurassic limestone ramparts and carved lanes of Sonar Qila in Jaisalmer" class="w-full h-72 md:h-80 object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="4905dce12d3ebf84===../../images/jaisalmer_sonar_qila.jpg">
+            </figure>
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm lg:pl-gutter-lg border-l border-light-outline-variant pl-gutter-md">
+              <div class="flex items-baseline gap-gutter-md">
+                <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">1156 AD</span>
+                <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="mono-sm">Trikuta Hill · Living Fort</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+                Sonar Qila — The Golden Fort
+              </h3>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Rawal Jaisal raised these ramparts from golden Jurassic limestone that catches the late-afternoon sun and glows like honey. Nearly 4,000 residents still call its winding sandstone lanes home, living beside centuries-old carved Jain temples and open-air courtyards.
+              </p>
+            </div>
+          </article>
+
+          <!-- Story 2: Patwon ki Haveli (Story Left, Image Right) -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center reveal-slow">
+            <div class="lg:col-span-7 order-2 lg:order-1 flex flex-col gap-gutter-sm border-l border-light-outline-variant pl-gutter-md lg:pl-gutter-lg">
+              <div class="flex items-baseline gap-gutter-md">
+                <span class="font-display text-display-md-mobile md:text-display-md text-light-primary tabular-nums" data-design-text-token="display-md">1805–1860</span>
+                <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="mono-sm">Old City · Sandstone Craft</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+                Patwon ki Haveli &amp; Jharokhas
+              </h3>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Five interconnected merchant mansions built by the Patwa brothers along the Silk Road caravan route. Their overhanging <em>jharokha</em> balconies were carved as stone lace — cooling desert winds as they pass through and softening the fierce Thar glare inside.
+              </p>
+            </div>
+            <figure class="lg:col-span-5 order-1 lg:order-2 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrCG5GQEYQ9KHTGtLhdPoXrbGSqPyJzUuwoGoCaRJd0b9cET8ryrXFPlynSB5qaEk6w6Vy3SNy4-oPKF9HBRjgrlxFgIW1T5uAUOJ7eWiUyJMrdmxQspPg0-lPQJbBLeVJr-sDN1XX5GaILdKqZwoCSMhlqjTX4oDlI4c4sraRcmMYTcT7kivL9bwS29jB3GM_qGIFnnkzl5rWgx53ijZhrPCLTdDdVPQBux88mkf3Vgrqpo0JbMjiCM2_qRyDaQ" alt="Intricately carved golden sandstone jharokha balconies of Patwon ki Haveli in Jaisalmer" class="w-full h-72 md:h-80 object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="2cbe9e7567b06345===../../images/patwon_haveli_jharokha.jpg">
+            </figure>
+          </article>
+
+          <!-- Story 3: Kanoi Village (Image Left, Story Right) -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center reveal-slow">
+            <figure class="lg:col-span-5 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrAiefgTLrKrVS69NPhybKxXdPwF8ZSu25kGsARFtUb7nixAhAoU7V8-z4dYWvDoAyzMuV4hXhDqX8IzV09uNYMJyDQbpvkCqtNe3fuKHHbGP8O0tCRGobRpG5m9RG-ZZRsh9w71kMdt5lp0dtDmGSk1JpAF-uwWjEk2aMSfasATocFdrexUEAF1ZMeJbn03E3JnlZeknh8NbUW9W0tHR0RWiXzsa6HGouXrxk51nFUx1QbIYFvkEvMr4iIfOSDcodA" alt="Mud-plastered desert courtyard in Kanoi village with traditional white mandana motifs" class="w-full h-72 md:h-80 object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="3cab2d5fc05f2cb8===../../images/kanoi_village_courtyard.jpg">
+            </figure>
+            <div class="lg:col-span-7 flex flex-col gap-gutter-sm lg:pl-gutter-lg border-l border-light-outline-variant pl-gutter-md">
+              <div class="flex items-baseline gap-gutter-md">
+                <span class="font-display text-display-md-mobile md:text-display-md text-light-primary" data-design-text-token="display-md">Kanoi</span>
+                <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="mono-sm">Sam Dunes · Desert Wisdom</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+                Mud-Plastered Courtyards &amp; Living Thar
+              </h3>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Beside the sweeping dunes, Kanoi preserves quiet desert architecture — cool mud-plastered walls, ingenious rainwater catchments, and slow-simmered millet kitchens that show how families have lived in harmony with arid sands for generations.
+              </p>
+            </div>
+          </article>
+
+          <!-- Story 4: Caravan Kitchens (Story Left, Image Right) -->
+          <article class="group grid grid-cols-1 lg:grid-cols-12 gap-gutter-xl items-center reveal-slow">
+            <div class="lg:col-span-7 order-2 lg:order-1 flex flex-col gap-gutter-sm border-l border-light-outline-variant pl-gutter-md lg:pl-gutter-lg">
+              <div class="flex items-baseline gap-gutter-md">
+                <span class="font-display text-display-md-mobile md:text-display-md text-light-primary" data-design-text-token="display-md">Ghotua</span>
+                <span class="font-mono text-mono-sm uppercase tracking-widest text-light-on-surface-variant" data-design-text-token="mono-sm">Old City · Caravan Kitchens</span>
+              </div>
+              <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">
+                Laddoo, Kachori &amp; Spice-Route Lanes
+              </h3>
+              <p class="font-body text-body-lg text-light-on-surface-variant text-pretty" data-design-text-token="body-lg">
+                Born from traders who needed rich, sustaining fare after weeks across the dunes: crisp, flaky <em>pyaaz kachoris</em>, saffron-scented <em>makhaniya lassi</em>, and Jaisalmer’s signature slow-roasted <em>ghotua laddoos</em> still made in the same old-city lanes.
+              </p>
+            </div>
+            <figure class="lg:col-span-5 order-1 lg:order-2 overflow-hidden palace-dome">
+              <img src="https://lh3.googleusercontent.com/aida/ALJJyrDn0bD2OC3DFQ2UfrU-lfNpRSYDajMifKkYOYE8-yJV-_IjiLzT9QxAapG4KKL6-VSTxKStn4jFDj3Etubwf3r9fWpP9gK8LJu2OrwlTMzm6C6aDK1g2ynNajDHBUNmwNgESBFyf5MDFGPklsT2c5MLdDaN6Aw6XBzt5kWgej5FTEBqmmIPVhq9gfJ9Sx5yHHBtLKrbd5nV8xoKCX4005Y2ltnDrIPxmWXaFDEI-bhaTAER_FyqTgGv7yqbxHpEsA" alt="Traditional Jaisalmer ghotua laddoos, pyaaz kachoris, and saffron makhaniya lassi in an earthen kulhad" class="w-full h-72 md:h-80 object-cover transition-transform duration-dune-drift ease-out group-hover:scale-105" data-stitch-original-src="a00a7aa9941d8072===../../images/jaisalmer_caravan_food.jpg">
+            </figure>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Before You Come -->
+    <section id="facts" class="bg-light-surface text-light-on-surface py-section px-gutter-lg md:px-page-margin border-t border-light-outline-variant">
+      <div class="max-w-5xl mx-auto flex flex-col gap-gutter-xl">
+        <div class="max-w-2xl flex flex-col gap-gutter-xs">
+          <span class="font-label text-label-sm uppercase text-light-primary tracking-widest" data-design-text-token="label-sm">Before You Come</span>
+          <h2 class="font-headline text-headline-lg-mobile md:text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">
+            Stated plainly, from Jaisalmer to Jaisalmer
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-xl pt-gutter-md border-t border-light-outline-variant">
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">What is included</h3>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">01</span>
+                <span data-design-text-token="body-md">Two nights at our desert camp beside the Sam dunes, with midday rest built into every afternoon.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">02</span>
+                <span data-design-text-token="body-md">All camp meals, high tea, lantern-lit dinner on the dunes, and the Day 3 Jaisalmer old-city food trail.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">03</span>
+                <span data-design-text-token="body-md">Reth Snan &amp; singing bowls, Bhavai folk evening, telescope stargazing, sunrise camel ride, and 4x4 jeep safari.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">04</span>
+                <span data-design-text-token="body-md">Guided walks through Kanoi village, Sonar Qila, and Patwon ki Haveli, with Jaisalmer pickup and drop.</span>
+              </li>
+            </ul>
+          </div>
+
+          <div class="flex flex-col gap-gutter-md">
+            <h3 class="font-title text-title-lg text-light-on-surface" data-design-text-token="title-lg">Good to know</h3>
+            <ul class="flex flex-col gap-gutter-sm font-body text-body-md text-light-on-surface-variant">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">·</span>
+                <span data-design-text-token="body-md"><strong class="font-semibold text-light-on-surface">Who it suits:</strong> Families, small groups, and solo travellers seeking the Thar without party camps or loudspeakers.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">·</span>
+                <span data-design-text-token="body-md"><strong class="font-semibold text-light-on-surface">The table:</strong> Traditional Rajasthani vegetarian meals throughout camp stays, plus curated old-city street tastings.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="font-mono text-mono-sm text-light-primary pt-1" data-design-text-token="mono-sm">·</span>
+                <span data-design-text-token="body-md"><strong class="font-semibold text-light-on-surface">Desert nights:</strong> Winter evenings drop quickly after sunset — pack a warm layer for stargazing on the ridge.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Desert Dune Wave into Nocturnal Closing -->
+    <div class="bg-light-surface relative leading-none">
+      <div class="max-w-6xl mx-auto px-gutter-lg md:px-page-margin flex justify-end pb-gutter-xs">
+        <span class="scroll-reveal-badge font-mono text-mono-sm uppercase tracking-widest text-light-primary" data-design-text-token="mono-sm">
+          ✦ Nightfall on the Dunes · Leave the Noise Behind
+        </span>
+      </div>
+      <svg viewBox="0 0 1440 64" preserveAspectRatio="none" class="w-full h-10 md:h-14 fill-dark-surface" aria-hidden="true">
+        <path d="M0,40 C300,8 640,68 980,26 C1180,4 1340,44 1440,22 L1440,64 L0,64 Z"></path>
+      </svg>
+    </div>
+
+    <!-- Nocturnal Heritage Closing -->
+    <section id="reserve" data-scroll-label="Leave the Noise Behind" data-scroll-sub="Enquire · Jaisalmer" class="bg-dark-surface text-dark-on-surface py-section px-gutter-lg md:px-page-margin">
+      <div class="max-w-3xl mx-auto text-center flex flex-col items-center gap-gutter-lg">
+        <span class="font-devanagari text-headline-lg-mobile md:text-headline-lg text-dark-primary" data-design-text-token="headline-lg">रेत · Reth</span>
+        <h2 class="font-display text-display-md-mobile md:text-display-md text-dark-on-surface text-balance" data-design-text-token="display-md">
+          Leave the noise behind.
+        </h2>
+        <p class="font-display italic text-headline-md text-dark-on-surface-variant" data-design-text-token="headline-md">
+          Travel Towards Your Real Self.
+        </p>
+
+        <div class="flex flex-wrap items-center justify-center gap-gutter-md pt-gutter-sm">
+          <a href="https://wa.me/919727027061" target="_blank" rel="noopener" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md rounded-full bg-dark-primary text-dark-on-primary font-label text-label-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-light-primary-container hover:text-light-on-primary-container">
+            <span data-design-text-token="label-sm">Enquire About Reth</span>
+          </a>
+
+          <a href="mailto:aarohescapes@gmail.com" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center px-gutter-xl py-gutter-md rounded-full border border-dark-outline-variant text-dark-on-surface font-label text-label-sm uppercase tracking-widest transition-colors duration-state-change hover:bg-dark-surface-container-high">
+            <span data-design-text-token="label-sm">Write to Aaroh</span>
+          </a>
+        </div>
+
+        <p class="font-mono text-mono-sm text-dark-on-surface-variant pt-gutter-md tabular-nums" data-design-text-token="mono-sm">
+          +91 97270 27061 · aarohescapes@gmail.com · @aarohescapes
+        </p>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark-surface-container-lowest text-dark-on-surface-variant py-gutter-xl px-gutter-lg md:px-page-margin border-t border-dark-outline-variant">
+      <div class="max-w-6xl mx-auto flex flex-col md:flex-row items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <svg width="28" height="28" viewBox="0 0 100 96" fill="currentColor" aria-hidden="true" class="text-dark-on-surface">
+            <path d="M50 6 C46 19 39 29 31 38 C40 33 46 27 50 20 C54 27 60 33 69 38 C61 29 54 19 50 6 Z"></path>
+            <path d="M50 28 C44 41 34 52 22 62 C34 56 44 49 50 41 C56 49 66 56 78 62 C66 52 56 41 50 28 Z"></path>
+            <path d="M50 50 C42 64 29 76 13 86 C29 79 42 71 50 63 C58 71 71 79 87 86 C71 76 58 64 50 50 Z"></path>
+          </svg>
+          <div class="flex flex-col items-center leading-none">
+            <span class="font-display text-title-lg tracking-wider text-dark-on-surface" data-design-text-token="title-lg">Aaroh</span>
+            <span class="flex items-center gap-1.5 mt-0.5">
+              <span class="w-2.5 h-px bg-dark-primary"></span>
+              <span class="font-label text-[10px] leading-none uppercase tracking-widest text-dark-primary">Escapes</span>
+              <span class="w-2.5 h-px bg-dark-primary"></span>
+            </span>
+          </div>
+        </div>
+        <span class="font-mono text-mono-sm text-dark-on-surface-variant" data-design-text-token="mono-sm">
+          Jaisalmer · Rajasthan · India
+        </span>
+      </div>
+    </footer>
+
+  </div>
+
+  <!-- Floating Desert Soundscape Toggle Pill -->
+  <button id="soundscape-toggle" type="button" aria-pressed="false" class="fixed bottom-6 left-6 z-40 hidden md:inline-flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-dark-surface/95 text-dark-on-surface border border-dark-primary/50 shadow-lg backdrop-blur-sm transition-all duration-surface-enter hover:border-dark-primary">
+    <span id="sound-dot" class="w-2 h-2 rounded-full bg-dark-outline"></span>
+    <span id="sound-label" class="font-mono text-mono-sm text-dark-on-surface" data-design-text-token="mono-sm">♪ Desert Sound · Off</span>
+  </button>
+
+  <!-- Floating Scroll-Triggered Desert Waypoint Pill -->
+  <aside id="scroll-waypoint" aria-live="polite" class="fixed bottom-6 right-6 z-40 hidden md:flex items-center gap-gutter-sm px-gutter-md py-gutter-sm rounded-full bg-dark-surface/95 text-dark-on-surface border border-dark-primary/50 shadow-lg backdrop-blur-sm transition-all duration-surface-enter">
+    <span class="w-2 h-2 rounded-full bg-dark-primary"></span>
+    <span id="waypoint-label" class="font-title text-body-md text-dark-on-surface" data-design-text-token="body-md">Jaisalmer · Chhatri Ridge</span>
+    <span class="text-dark-outline">·</span>
+    <span id="waypoint-sub" class="font-mono text-mono-sm text-dark-primary" data-design-text-token="mono-sm">Aaroh Original · 3 Days</span>
+  </aside>
+
+  <script>
+    (function () {
+      var tabs = Array.from(document.querySelectorAll('.day-tab'));
+      var panels = Array.from(document.querySelectorAll('.day-panel'));
+
+      var audioCtx = null;
+      var windGain = null;
+      var windPlaying = false;
+
+      function ensureAudio() {
+        if (!audioCtx) {
+          var Ctx = window.AudioContext || window.webkitAudioContext;
+          if (Ctx) audioCtx = new Ctx();
+        }
+        if (audioCtx && audioCtx.state === 'suspended') {
+          audioCtx.resume();
+        }
+        return audioCtx;
+      }
+
+      function playSingingBowl() {
+        var ctx = ensureAudio();
+        if (!ctx) return;
+        var now = ctx.currentTime;
+        [220, 441.5, 663].forEach(function (freq, i) {
+          var osc = ctx.createOscillator();
+          var gain = ctx.createGain();
+          osc.type = 'sine';
+          osc.frequency.setValueAtTime(freq, now);
+          gain.gain.setValueAtTime(0.0001, now);
+          gain.gain.exponentialRampToValueAtTime(0.11 / (i + 1), now + 0.08);
+          gain.gain.exponentialRampToValueAtTime(0.0001, now + 4.2);
+          osc.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(now);
+          osc.stop(now + 4.3);
+        });
+      }
+
+      function playKamaichaNote() {
+        var ctx = ensureAudio();
+        if (!ctx) return;
+        var now = ctx.currentTime;
+        [293.66, 349.23, 440, 523.25].forEach(function (freq, idx) {
+          var t = now + idx * 0.22;
+          var osc = ctx.createOscillator();
+          var filter = ctx.createBiquadFilter();
+          var gain = ctx.createGain();
+          osc.type = 'triangle';
+          osc.frequency.setValueAtTime(freq, t);
+          filter.type = 'lowpass';
+          filter.frequency.setValueAtTime(1100, t);
+          gain.gain.setValueAtTime(0.0001, t);
+          gain.gain.exponentialRampToValueAtTime(0.09, t + 0.04);
+          gain.gain.exponentialRampToValueAtTime(0.0001, t + 1.3);
+          osc.connect(filter);
+          filter.connect(gain);
+          gain.connect(ctx.destination);
+          osc.start(t);
+          osc.stop(t + 1.35);
+        });
+      }
+
+      function playSoftChime() {
+        var ctx = ensureAudio();
+        if (!ctx || !windPlaying) return;
+        var now = ctx.currentTime;
+        var osc = ctx.createOscillator();
+        var gain = ctx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(528, now);
+        gain.gain.setValueAtTime(0.0001, now);
+        gain.gain.exponentialRampToValueAtTime(0.04, now + 0.03);
+        gain.gain.exponentialRampToValueAtTime(0.0001, now + 1.1);
+        osc.connect(gain);
+        gain.connect(ctx.destination);
+        osc.start(now);
+        osc.stop(now + 1.15);
+      }
+
+      function toggleWindAmbience() {
+        var ctx = ensureAudio();
+        if (!ctx) return;
+        var btn = document.getElementById('soundscape-toggle');
+        var dot = document.getElementById('sound-dot');
+        var label = document.getElementById('sound-label');
+
+        if (!windGain) {
+          var bufferSize = ctx.sampleRate * 3;
+          var buffer = ctx.createBuffer(1, bufferSize, ctx.sampleRate);
+          var data = buffer.getChannelData(0);
+          var lastOut = 0;
+          for (var i = 0; i < bufferSize; i++) {
+            var white = Math.random() * 2 - 1;
+            data[i] = (lastOut + 0.02 * white) / 1.02;
+            lastOut = data[i];
+            data[i] *= 2.5;
+          }
+          var noise = ctx.createBufferSource();
+          noise.buffer = buffer;
+          noise.loop = true;
+          var filter = ctx.createBiquadFilter();
+          filter.type = 'bandpass';
+          filter.frequency.value = 340;
+          filter.Q.value = 0.8;
+          windGain = ctx.createGain();
+          windGain.gain.value = 0.0001;
+          noise.connect(filter);
+          filter.connect(windGain);
+          windGain.connect(ctx.destination);
+          noise.start();
+        }
+
+        windPlaying = !windPlaying;
+        var now = ctx.currentTime;
+        windGain.gain.cancelScheduledValues(now);
+        windGain.gain.setValueAtTime(Math.max(windGain.gain.value, 0.0001), now);
+        windGain.gain.exponentialRampToValueAtTime(windPlaying ? 0.06 : 0.0001, now + 0.8);
+
+        if (btn) btn.setAttribute('aria-pressed', windPlaying ? 'true' : 'false');
+        if (dot) {
+          dot.classList.toggle('bg-dark-primary', windPlaying);
+          dot.classList.toggle('bg-dark-outline', !windPlaying);
+        }
+        if (label) label.textContent = windPlaying ? '♪ Desert Sound · On' : '♪ Desert Sound · Off';
+        if (windPlaying) playSingingBowl();
+      }
+
+      var soundToggleBtn = document.getElementById('soundscape-toggle');
+      if (soundToggleBtn) {
+        soundToggleBtn.addEventListener('click', toggleWindAmbience);
+      }
+
+      Array.from(document.querySelectorAll('[data-play-sound]')).forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var kind = btn.getAttribute('data-play-sound');
+          if (kind === 'bowl') playSingingBowl();
+          if (kind === 'kamaicha') playKamaichaNote();
+        });
+      });
+
+      var routeStopBtns = Array.from(document.querySelectorAll('.route-stop-btn'));
+      var routeCaption = document.getElementById('route-stop-caption');
+      routeStopBtns.forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          routeStopBtns.forEach(function (b) {
+            b.classList.remove('text-light-primary', 'bg-light-surface-container-low', 'border-light-outline-variant');
+            b.classList.add('text-light-on-surface-variant', 'border-transparent');
+          });
+          btn.classList.add('text-light-primary', 'bg-light-surface-container-low', 'border-light-outline-variant');
+          btn.classList.remove('text-light-on-surface-variant', 'border-transparent');
+          if (routeCaption) routeCaption.textContent = btn.getAttribute('data-route-stop') || '';
+          playSoftChime();
+        });
+      });
+
+      function activateTab(targetTab) {
+        tabs.forEach(function (tab) {
+          var isSelected = tab === targetTab;
+          tab.setAttribute('aria-selected', isSelected ? 'true' : 'false');
+          tab.setAttribute('tabindex', isSelected ? '0' : '-1');
+          if (isSelected) {
+            tab.classList.add('border-light-primary', 'text-light-primary');
+            tab.classList.remove('border-transparent', 'text-light-on-surface-variant');
+          } else {
+            tab.classList.remove('border-light-primary', 'text-light-primary');
+            tab.classList.add('border-transparent', 'text-light-on-surface-variant');
+          }
+        });
+        var controlsId = targetTab.getAttribute('aria-controls');
+        panels.forEach(function (panel) {
+          if (panel.id === controlsId) {
+            panel.removeAttribute('hidden');
+          } else {
+            panel.setAttribute('hidden', '');
+          }
+        });
+        playSoftChime();
+      }
+
+      tabs.forEach(function (tab, idx) {
+        tab.addEventListener('click', function () { activateTab(tab); });
+        tab.addEventListener('keydown', function (e) {
+          if (e.key === 'ArrowRight') {
+            var next = tabs[(idx + 1) % tabs.length];
+            next.focus();
+            activateTab(next);
+          } else if (e.key === 'ArrowLeft') {
+            var prev = tabs[(idx - 1 + tabs.length) % tabs.length];
+            prev.focus();
+            activateTab(prev);
+          }
+        });
+      });
+
+      var waypointLabel = document.getElementById('waypoint-label');
+      var waypointSub = document.getElementById('waypoint-sub');
+      var scrollSections = Array.from(document.querySelectorAll('[data-scroll-label]'));
+      var revealBadges = Array.from(document.querySelectorAll('.scroll-reveal-badge, .reveal-slow'));
+
+      if ('IntersectionObserver' in window) {
+        var sectionObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              var lbl = entry.target.getAttribute('data-scroll-label');
+              var sub = entry.target.getAttribute('data-scroll-sub');
+              if (lbl && waypointLabel) waypointLabel.textContent = lbl;
+              if (sub && waypointSub) waypointSub.textContent = sub;
+            }
+          });
+        }, { threshold: 0.35 });
+
+        scrollSections.forEach(function (sec) { sectionObserver.observe(sec); });
+
+        var badgeObserver = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (entry.isIntersecting) {
+              entry.target.classList.add('is-visible');
+            }
+          });
+        }, { threshold: 0.15 });
+
+        revealBadges.forEach(function (badge) { badgeObserver.observe(badge); });
+      } else {
+        revealBadges.forEach(function (badge) { badge.classList.add('is-visible'); });
+      }
+    })();
+  </script>
+
+
+</body></html>

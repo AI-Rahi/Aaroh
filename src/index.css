@@ -1,0 +1,713 @@
+@import "tailwindcss";
+
+@theme {
+  --color-light-primary: #753E0B;
+  --color-light-on-primary: #FFF8F0;
+  --color-light-primary-container: #945418;
+  --color-light-on-primary-container: #FFFDF9;
+  --color-light-secondary: #664021;
+  --color-light-on-secondary: #FFF8F0;
+  --color-light-secondary-container: #F5D6B3;
+  --color-light-on-secondary-container: #543519;
+  --color-light-tertiary: #134D64;
+  --color-light-on-tertiary: #FFFFFF;
+  --color-light-tertiary-container: #2B6982;
+  --color-light-on-tertiary-container: #FFFFFF;
+  --color-light-background: #F5E9D6;
+  --color-light-on-background: #26180E;
+  --color-light-surface: #F5E9D6;
+  --color-light-surface-dim: #DFCBB0;
+  --color-light-surface-bright: #FBF3E6;
+  --color-light-surface-container-lowest: #FBF3E6;
+  --color-light-surface-container-low: #EFE0C9;
+  --color-light-surface-container: #E7D2B3;
+  --color-light-surface-container-high: #DFC7A4;
+  --color-light-surface-container-highest: #D6BC96;
+  --color-light-on-surface: #26180E;
+  --color-light-surface-variant: #EAD8BE;
+  --color-light-on-surface-variant: #543B27;
+  --color-light-outline: #8A6D51;
+  --color-light-outline-variant: #CEB391;
+
+  --color-dark-primary: #F2B863;
+  --color-dark-on-primary: #2E1A06;
+  --color-dark-primary-container: #A86220;
+  --color-dark-on-primary-container: #FFF8F0;
+  --color-dark-secondary: #DFBE98;
+  --color-dark-on-secondary: #38220D;
+  --color-dark-secondary-container: #4D331B;
+  --color-dark-on-secondary-container: #E8CFAF;
+  --color-dark-tertiary: #8BCBE8;
+  --color-dark-on-tertiary: #052E3F;
+  --color-dark-background: #1D130C;
+  --color-dark-on-background: #F5E6D3;
+  --color-dark-surface: #1D130C;
+  --color-dark-surface-dim: #140D08;
+  --color-dark-surface-bright: #3D2B1D;
+  --color-dark-surface-container-lowest: #140D08;
+  --color-dark-surface-container-low: #23170E;
+  --color-dark-surface-container: #291C12;
+  --color-dark-surface-container-high: #352519;
+  --color-dark-surface-container-highest: #422F20;
+  --color-dark-on-surface: #F5E6D3;
+  --color-dark-surface-variant: #4D3725;
+  --color-dark-on-surface-variant: #D9C2A7;
+  --color-dark-outline: #9C7E62;
+  --color-dark-outline-variant: #59402B;
+
+  --font-display: "Cormorant Garamond", serif;
+  --font-headline: "Cormorant Garamond", serif;
+  --font-title: "Cormorant Garamond", serif;
+  --font-body: "Lato", sans-serif;
+  --font-label: "Lato", sans-serif;
+  --font-mono: "Red Hat Mono", monospace;
+  --font-devanagari: "Tiro Devanagari Hindi", "Cormorant Garamond", serif;
+
+  --spacing-gutter-xs: 4px;
+  --spacing-gutter-sm: 8px;
+  --spacing-gutter-md: 16px;
+  --spacing-gutter-lg: 24px;
+  --spacing-gutter-xl: 32px;
+  --spacing-section: 64px;
+  --spacing-page-margin: 32px;
+
+  --text-display-lg: 64px;
+  --text-display-lg--line-height: 72px;
+  --text-display-lg--letter-spacing: -0.5px;
+  --text-display-lg--font-weight: 500;
+
+  --text-display-lg-mobile: 32px;
+  --text-display-lg-mobile--line-height: 38px;
+  --text-display-lg-mobile--letter-spacing: -0.25px;
+  --text-display-lg-mobile--font-weight: 500;
+
+  --text-display-md: 48px;
+  --text-display-md--line-height: 56px;
+  --text-display-md--letter-spacing: -0.25px;
+  --text-display-md--font-weight: 500;
+
+  --text-display-md-mobile: 28px;
+  --text-display-md-mobile--line-height: 34px;
+  --text-display-md-mobile--letter-spacing: 0px;
+  --text-display-md-mobile--font-weight: 500;
+
+  --text-headline-lg: 36px;
+  --text-headline-lg--line-height: 44px;
+  --text-headline-lg--letter-spacing: -0.2px;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 26px;
+  --text-headline-lg-mobile--line-height: 32px;
+  --text-headline-lg-mobile--letter-spacing: 0px;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 28px;
+  --text-headline-md--line-height: 36px;
+  --text-headline-md--letter-spacing: 0px;
+  --text-headline-md--font-weight: 600;
+
+  --text-title-lg: 22px;
+  --text-title-lg--line-height: 28px;
+  --text-title-lg--letter-spacing: 0px;
+  --text-title-lg--font-weight: 600;
+
+  --text-body-lg: 18px;
+  --text-body-lg--line-height: 28px;
+  --text-body-lg--letter-spacing: 0px;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 16px;
+  --text-body-md--line-height: 26px;
+  --text-body-md--letter-spacing: 0.1px;
+  --text-body-md--font-weight: 400;
+
+  --text-label-lg: 14px;
+  --text-label-lg--line-height: 20px;
+  --text-label-lg--letter-spacing: 0.8px;
+  --text-label-lg--font-weight: 600;
+
+  --text-label-sm: 12px;
+  --text-label-sm--line-height: 16px;
+  --text-label-sm--letter-spacing: 1.4px;
+  --text-label-sm--font-weight: 600;
+
+  --text-mono-md: 14px;
+  --text-mono-md--line-height: 20px;
+  --text-mono-md--letter-spacing: 0.4px;
+  --text-mono-md--font-weight: 500;
+
+  --text-mono-sm: 12px;
+  --text-mono-sm--line-height: 16px;
+  --text-mono-sm--letter-spacing: 0.6px;
+  --text-mono-sm--font-weight: 500;
+
+  --transition-duration-state-change: 200ms;
+  --transition-duration-surface-enter: 500ms;
+  --transition-duration-dune-drift: 900ms;
+}
+
+.palace-dome {
+  clip-path: url(#palace-dome-clip);
+}
+
+@keyframes slowDuneFloat {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+@keyframes routeDashFlow {
+  to {
+    stroke-dashoffset: -48;
+  }
+}
+
+@keyframes waypointPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.85;
+  }
+  50% {
+    transform: scale(1.45);
+    opacity: 0.3;
+  }
+}
+
+@keyframes heroDesertDrift {
+  0% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+  50% {
+    transform: scale(1.1) translate3d(-1.5%, -0.8%, 0);
+  }
+  100% {
+    transform: scale(1.03) translate3d(0%, 0%, 0);
+  }
+}
+
+@keyframes camelCaravanGlide {
+  0% {
+    transform: translate3d(115vw, 0, 0);
+    opacity: 0;
+  }
+  8% {
+    opacity: 0.72;
+  }
+  92% {
+    opacity: 0.72;
+  }
+  100% {
+    transform: translate3d(-35vw, 0, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes camelStrideBob {
+  0%, 100% {
+    transform: translateY(0px) rotate(0deg);
+  }
+  25% {
+    transform: translateY(-2.5px) rotate(-0.6deg);
+  }
+  50% {
+    transform: translateY(0.5px) rotate(0.4deg);
+  }
+  75% {
+    transform: translateY(-2px) rotate(-0.4deg);
+  }
+}
+
+@keyframes desertWindShimmer {
+  0% {
+    transform: translate3d(-8%, 0, 0);
+    opacity: 0.22;
+  }
+  50% {
+    transform: translate3d(8%, -1.5%, 0);
+    opacity: 0.4;
+  }
+  100% {
+    transform: translate3d(-8%, 0, 0);
+    opacity: 0.22;
+  }
+}
+
+.animate-hero-desert {
+  will-change: transform;
+  animation: heroDesertDrift 26s ease-in-out infinite;
+}
+
+.animate-camel-caravan {
+  will-change: transform, opacity;
+  animation: camelCaravanGlide 42s linear infinite;
+}
+
+.animate-camel-stride {
+  animation: camelStrideBob 1.8s ease-in-out infinite;
+}
+
+.animate-desert-shimmer {
+  will-change: transform, opacity;
+  animation: desertWindShimmer 14s ease-in-out infinite;
+}
+
+.animate-slow-float {
+  animation: slowDuneFloat 7s ease-in-out infinite;
+}
+
+.animate-route-dash {
+  stroke-dasharray: 6 6;
+  animation: routeDashFlow 3.5s linear infinite;
+}
+
+.animate-waypoint-pulse {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: waypointPulse 2.8s ease-in-out infinite;
+}
+
+.reveal-slow {
+  opacity: 0;
+  transform: translateY(14px);
+  transition: opacity 900ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.reveal-slow.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.scroll-image-warmth {
+  filter: sepia(0.18) brightness(0.95);
+  transform: scale(1.03);
+  transition: filter 900ms cubic-bezier(0.22, 1, 0.36, 1),
+    transform 900ms cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.is-visible .scroll-image-warmth,
+.scroll-image-warmth.is-visible {
+  filter: sepia(0) brightness(1);
+  transform: scale(1);
+}
+
+.timeline-milestone-dot {
+  transform: scale(0.75);
+  opacity: 0.45;
+  box-shadow: 0 0 0 0 rgba(148, 84, 24, 0);
+  transition: transform 600ms cubic-bezier(0.16, 1, 0.3, 1),
+    opacity 600ms ease-out,
+    box-shadow 700ms ease-out,
+    background-color 600ms ease-out;
+}
+
+.is-visible > .timeline-milestone-dot,
+.timeline-milestone.is-visible .timeline-milestone-dot {
+  transform: scale(1.1);
+  opacity: 1;
+  box-shadow: 0 0 0 6px rgba(148, 84, 24, 0.16);
+}
+
+.is-visible > .timeline-milestone-dot-night,
+.timeline-milestone.is-visible .timeline-milestone-dot-night {
+  transform: scale(1.1);
+  opacity: 1;
+  box-shadow: 0 0 0 6px rgba(19, 77, 100, 0.2);
+}
+
+@keyframes timelineRowIn {
+  from {
+    opacity: 0;
+    transform: translateY(10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes heroFadeRise {
+  from {
+    opacity: 0;
+    transform: translateY(16px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes ambientBreathe {
+  0%, 100% {
+    opacity: 0.42;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.72;
+    transform: scale(1.06);
+  }
+}
+
+@keyframes starMoteDrift {
+  0% {
+    transform: translate3d(0, 10px, 0) scale(0.85);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.75;
+  }
+  75% {
+    opacity: 0.55;
+  }
+  100% {
+    transform: translate3d(14px, -28px, 0) scale(1.1);
+    opacity: 0;
+  }
+}
+
+@keyframes loaderSweep {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+
+.timeline-row-enter {
+  animation: timelineRowIn 450ms cubic-bezier(0.16, 1, 0.3, 1) both;
+}
+
+.hero-rise {
+  animation: heroFadeRise 1100ms cubic-bezier(0.22, 1, 0.36, 1) both;
+}
+
+.animate-ambient-breathe {
+  animation: ambientBreathe 12s ease-in-out infinite;
+}
+
+.animate-star-mote {
+  will-change: transform, opacity;
+  animation: starMoteDrift 9s ease-in-out infinite;
+}
+
+.animate-loader-sweep {
+  transform-origin: left center;
+  animation: loaderSweep 1050ms cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.mask-horizon-fade {
+  -webkit-mask-image: radial-gradient(
+    ellipse 74% 74% at 50% 48%,
+    black 46%,
+    rgba(0, 0, 0, 0.6) 72%,
+    transparent 98%
+  );
+  mask-image: radial-gradient(
+    ellipse 74% 74% at 50% 48%,
+    black 46%,
+    rgba(0, 0, 0, 0.6) 72%,
+    transparent 98%
+  );
+}
+
+@keyframes bowlRipple {
+  0%, 100% {
+    transform: scale(0.92);
+    opacity: 0.45;
+  }
+  50% {
+    transform: scale(1.1);
+    opacity: 0.9;
+  }
+}
+
+@keyframes slowOrbit {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+.animate-bowl-ripple {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: bowlRipple 5.5s ease-in-out infinite;
+}
+
+.animate-slow-orbit {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: slowOrbit 28s linear infinite;
+}
+
+@keyframes windDustDrift {
+  0% {
+    transform: translate3d(-12px, 6px, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.65;
+  }
+  80% {
+    opacity: 0.45;
+  }
+  100% {
+    transform: translate3d(96px, -16px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes emberRise {
+  0% {
+    transform: translate3d(0, 12px, 0) scale(0.9);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.78;
+  }
+  75% {
+    opacity: 0.5;
+  }
+  100% {
+    transform: translate3d(-18px, -78px, 0) scale(0.45);
+    opacity: 0;
+  }
+}
+
+@keyframes lanternBreathe {
+  0%, 100% {
+    transform: scale(0.96);
+    opacity: 0.48;
+  }
+  45% {
+    transform: scale(1.06);
+    opacity: 0.8;
+  }
+  70% {
+    transform: scale(1.01);
+    opacity: 0.62;
+  }
+}
+
+@keyframes shootingStarStreak {
+  0%, 72% {
+    transform: translate3d(0, 0, 0) scaleX(0.4);
+    opacity: 0;
+  }
+  78% {
+    opacity: 0.85;
+  }
+  88% {
+    transform: translate3d(-140px, 68px, 0) scaleX(1.2);
+    opacity: 0;
+  }
+  100% {
+    transform: translate3d(-140px, 68px, 0);
+    opacity: 0;
+  }
+}
+
+@keyframes duneWindRibbon {
+  0%, 100% {
+    transform: translate3d(-2%, 0, 0);
+  }
+  50% {
+    transform: translate3d(2%, -4px, 0);
+  }
+}
+
+@keyframes safariDrive {
+  0% {
+    transform: translate3d(-14px, 4px, 0) rotate(-3deg);
+  }
+  25% {
+    transform: translate3d(6px, -6px, 0) rotate(2.5deg);
+  }
+  50% {
+    transform: translate3d(24px, 2px, 0) rotate(-1.5deg);
+  }
+  75% {
+    transform: translate3d(8px, -8px, 0) rotate(-3.5deg);
+  }
+  100% {
+    transform: translate3d(-14px, 4px, 0) rotate(-3deg);
+  }
+}
+
+@keyframes wheelSpin {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes dustCloud {
+  0% {
+    transform: translate3d(0, 0, 0) scale(0.75);
+    opacity: 0;
+  }
+  25% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(-62px, -16px, 0) scale(1.75);
+    opacity: 0;
+  }
+}
+
+@keyframes bhavaiSway {
+  0%, 100% {
+    transform: translate3d(-5px, 0, 0) rotate(-2.5deg);
+  }
+  50% {
+    transform: translate3d(5px, -4px, 0) rotate(2.5deg);
+  }
+}
+
+@keyframes matkaBalance {
+  0%, 100% {
+    transform: translate3d(2px, 0, 0) rotate(1.5deg);
+  }
+  50% {
+    transform: translate3d(-2px, -2px, 0) rotate(-1.5deg);
+  }
+}
+
+@keyframes milkyWayWave {
+  0%, 100% {
+    transform: translate3d(-1.5%, 0, 0) scaleY(1);
+    opacity: 0.68;
+  }
+  50% {
+    transform: translate3d(1.5%, -6px, 0) scaleY(1.06);
+    opacity: 0.92;
+  }
+}
+
+@keyframes fortSwallow {
+  0% {
+    transform: translate3d(-24px, 8px, 0);
+    opacity: 0;
+  }
+  20% {
+    opacity: 0.72;
+  }
+  80% {
+    opacity: 0.65;
+  }
+  100% {
+    transform: translate3d(72px, -18px, 0);
+    opacity: 0;
+  }
+}
+
+.animate-wind-dust {
+  will-change: transform, opacity;
+  animation: windDustDrift 14s ease-in-out infinite;
+}
+
+.animate-ember-rise {
+  will-change: transform, opacity;
+  animation: emberRise 8.5s ease-out infinite;
+}
+
+.animate-lantern-breathe {
+  will-change: transform, opacity;
+  animation: lanternBreathe 5.5s ease-in-out infinite;
+}
+
+.animate-shooting-star {
+  will-change: transform, opacity;
+  animation: shootingStarStreak 12s ease-in infinite;
+}
+
+.animate-dune-ribbon {
+  will-change: transform;
+  animation: duneWindRibbon 20s ease-in-out infinite;
+}
+
+.animate-safari-drive {
+  will-change: transform;
+  animation: safariDrive 7.5s ease-in-out infinite;
+}
+
+.animate-wheel-spin {
+  transform-box: fill-box;
+  transform-origin: center;
+  animation: wheelSpin 1.4s linear infinite;
+}
+
+.animate-dust-cloud {
+  will-change: transform, opacity;
+  animation: dustCloud 2.4s ease-out infinite;
+}
+
+.animate-bhavai-sway {
+  transform-box: fill-box;
+  transform-origin: 50% 92%;
+  animation: bhavaiSway 4.2s ease-in-out infinite;
+}
+
+.animate-matka-balance {
+  transform-box: fill-box;
+  transform-origin: 50% 100%;
+  animation: matkaBalance 4.2s ease-in-out infinite;
+}
+
+.animate-milky-way-wave {
+  will-change: transform, opacity;
+  animation: milkyWayWave 9s ease-in-out infinite;
+}
+
+.animate-fort-swallow {
+  will-change: transform, opacity;
+  animation: fortSwallow 11s ease-in-out infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reveal-slow,
+  .scroll-image-warmth,
+  .timeline-milestone-dot {
+    opacity: 1 !important;
+    transform: none !important;
+    filter: none !important;
+    box-shadow: none !important;
+    transition: none !important;
+  }
+  .timeline-row-enter,
+  .hero-rise,
+  .animate-ambient-breathe,
+  .animate-star-mote,
+  .animate-loader-sweep,
+  .animate-slow-float,
+  .animate-route-dash,
+  .animate-waypoint-pulse,
+  .animate-hero-desert,
+  .animate-camel-caravan,
+  .animate-camel-stride,
+  .animate-desert-shimmer,
+  .animate-bowl-ripple,
+  .animate-slow-orbit,
+  .animate-wind-dust,
+  .animate-ember-rise,
+  .animate-lantern-breathe,
+  .animate-shooting-star,
+  .animate-dune-ribbon,
+  .animate-safari-drive,
+  .animate-wheel-spin,
+  .animate-dust-cloud,
+  .animate-bhavai-sway,
+  .animate-matka-balance,
+  .animate-milky-way-wave,
+  .animate-fort-swallow {
+    animation: none !important;
+  }
+}
